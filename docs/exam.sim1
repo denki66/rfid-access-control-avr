@@ -1,0 +1,131 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Subcircuit" CircId="Mega-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-312,-432" rotation="0" hflip="1" vflip="1" label="Mega-1" idLabPos="4.41636,-10.0632" labelrot="0" valLabPos="-16,20" valLabRot="0" Logic_Symbol="false">
+<mainCompProps MainCompId="mega2560-63" Frequency="16 MHz" Program="../../../../../Documents/PlatformIO/Projects/ACS_Mega/.pio/build/megaatmega2560/firmware.hex" Auto_Load="false" saveEepr="true" MainMcu="true" eeprom="87,65,49,66,50,0,0,143,201,120,124,1,0,65,49,66,49,0,0,9,197,120,124,0,0,65,49,66,51,0,0,145,230,121,124,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0," SerialMon="-1" />
+</item>
+
+<item itemtype="Subcircuit" CircId="Nano-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-624,-376" rotation="0" hflip="1" vflip="1" label="Nano-2" idLabPos="-25.4102,-15.3192" labelrot="0" valLabPos="-16,20" valLabRot="0">
+<mainCompProps MainCompId="m328 TQFP-269" Frequency="16 MHz" Program="../../../../../Documents/PlatformIO/Projects/ACS_Nano/.pio/build/nanoatmega328/firmware.hex" Auto_Load="false" saveEepr="true" MainMcu="false" SerialMon="-1" />
+</item>
+
+<item itemtype="Ssd1306" CircId="Ssd1306-4" mainComp="false" Show_id="true" Show_Val="false" Pos="-564,-444" rotation="0" hflip="1" vflip="1" label="Ssd1306-4" idLabPos="-32,-60" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="White" Width="128 _px" Height="64 _px" Rotate="true" Control_Code="60" Frequency="100 _kHz" />
+
+<item itemtype="KeyPad" CircId="KeyPad-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-736,-296" rotation="0" hflip="1" vflip="1" label="KeyPad-5" idLabPos="-8,-16" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="3" Key_Labels="123456789*0#" />
+
+<item itemtype="SerialTerm" CircId="SerialTerm-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-668,-344" rotation="0" hflip="-1" vflip="1" label="SerialTerm-6" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="KeyPad" CircId="KeyPad-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-156,-528" rotation="0" hflip="-1" vflip="1" label="KeyPad-11" idLabPos="-8,-16" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="3" Key_Labels="123456789*0#" />
+
+<item itemtype="Ssd1306" CircId="Ssd1306-12" mainComp="false" Show_id="true" Show_Val="false" Pos="-340,-488" rotation="0" hflip="1" vflip="1" label="Ssd1306-12" idLabPos="-32,-60" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="White" Width="128 _px" Height="64 _px" Rotate="true" Control_Code="60" Frequency="100 _kHz" />
+
+<item itemtype="AudioOut" CircId="AudioOut-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-384,-192" rotation="0" hflip="-1" vflip="1" label="AudioOut-14" idLabPos="-20,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="8 Ω" Frequency="1 kHz" />
+
+<item itemtype="Led" CircId="Led-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-356,-236" rotation="0" hflip="1" vflip="1" label="Led-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="false" Threshold="1.8 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Resistor" CircId="Resistor-16" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-400,-236" rotation="0" hflip="1" vflip="1" label="Resistor-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="200 Ω" />
+
+<item itemtype="SerialTerm" CircId="SerialTerm-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-360,-304" rotation="0" hflip="-1" vflip="1" label="SerialTerm-19" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="Servo" CircId="Servo-28" mainComp="false" Show_id="true" Show_Val="false" Pos="-36,-256" rotation="0" hflip="1" vflip="1" label="Servo-28" idLabPos="-16,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.2 _s/60º" MinPulse="1000 _µs" MaxPulse="2000 _µs" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" />
+
+<item itemtype="Subcircuit" CircId="Nano-29" mainComp="false" Show_id="true" Show_Val="false" Pos="-532,-200" rotation="0" hflip="1" vflip="1" label="Nano-29" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0">
+<mainCompProps MainCompId="m328 TQFP-269" Frequency="16 MHz" Program="../../../../../Documents/PlatformIO/Projects/ACS_Nano/.pio/build/nanoatmega328/firmware.hex" Auto_Load="false" saveEepr="true" MainMcu="false" SerialMon="-1" />
+</item>
+
+<item itemtype="SerialTerm" CircId="SerialTerm-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-576,-168" rotation="0" hflip="-1" vflip="1" label="SerialTerm-30" idLabPos="-20,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Baudrate="9600 _Bd" DataBits="8 _bits" StopBits="1 _bits" SerialMon="false" />
+
+<item itemtype="Ssd1306" CircId="Ssd1306-31" mainComp="false" Show_id="true" Show_Val="false" Pos="-404,8" rotation="0" hflip="1" vflip="1" label="Ssd1306-31" idLabPos="-32,-60" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="White" Width="128 _px" Height="64 _px" Rotate="true" Control_Code="60" Frequency="100 _kHz" />
+
+<item itemtype="KeyPad" CircId="KeyPad-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-644,-120" rotation="0" hflip="1" vflip="1" label="KeyPad-32" idLabPos="-8,-16" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4" Cols="3" Key_Labels="123456789*0#" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="SerialTerm-6-pin0" endpinid="Nano-2-0" pointList="-644,-352,-616,-352" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Ssd1306-12-PinSck" endpinid="Mega-1-21" pointList="-388,-440,-388,-384,-304,-384" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="Ssd1306-12-PinSda" endpinid="Mega-1-20" pointList="-380,-440,-380,-376,-304,-376" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="KeyPad-5-Pin0" endpinid="Nano-2-4" pointList="-688,-288,-652,-288,-652,-312,-616,-312" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="KeyPad-5-Pin1" endpinid="Nano-2-5" pointList="-688,-272,-648,-272,-648,-304,-616,-304" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="KeyPad-5-Pin2" endpinid="Nano-2-6" pointList="-688,-256,-644,-256,-644,-296,-616,-296" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="KeyPad-5-Pin3" endpinid="Nano-2-7" pointList="-688,-240,-640,-240,-640,-288,-616,-288" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="KeyPad-5-Pin4" endpinid="Nano-2-8" pointList="-736,-224,-736,-212,-636,-212,-636,-280,-616,-280" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="KeyPad-5-Pin5" endpinid="Nano-2-9" pointList="-720,-224,-720,-216,-632,-216,-632,-272,-616,-272" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="KeyPad-5-Pin6" endpinid="Nano-2-10" pointList="-704,-224,-628,-224,-628,-264,-616,-264" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="SerialTerm-6-pin1" endpinid="Nano-2-1" pointList="-644,-336,-644,-360,-616,-360" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="SerialTerm-19-pin0" endpinid="Mega-1-0" pointList="-336,-312,-304,-312" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="SerialTerm-19-pin1" endpinid="Mega-1-1" pointList="-336,-296,-336,-304,-304,-304" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="AudioOut-14-rPin" endpinid="Mega-1-GND0" pointList="-368,-192,-304,-192" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="AudioOut-14-lPin" endpinid="Mega-1-13" pointList="-368,-200,-304,-200" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Servo-28-in2" endpinid="Mega-1-A3" pointList="-84,-240,-104,-240,-104,-288,-160,-288" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Servo-28-in1" endpinid="Mega-1-GND1" pointList="-84,-256,-116,-256,-116,-240,-160,-240" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Servo-28-in0" endpinid="Mega-1-5V00" pointList="-84,-272,-136,-272,-136,-224,-160,-224" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="KeyPad-11-Pin0" endpinid="Mega-1-35" pointList="-172,-520,-248,-520,-248,-416" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="KeyPad-11-Pin1" endpinid="Mega-1-37" pointList="-172,-504,-240,-504,-240,-416" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="KeyPad-11-Pin2" endpinid="Mega-1-39" pointList="-172,-488,-232,-488,-232,-416" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="KeyPad-11-Pin3" endpinid="Mega-1-41" pointList="-172,-472,-224,-472,-224,-416" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="KeyPad-11-Pin4" endpinid="Mega-1-43" pointList="-156,-456,-216,-456,-216,-416" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="KeyPad-11-Pin5" endpinid="Mega-1-45" pointList="-140,-456,-140,-448,-208,-448,-208,-416" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="KeyPad-11-Pin6" endpinid="Mega-1-47" pointList="-124,-456,-124,-440,-200,-440,-200,-416" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Mega-1-11" endpinid="Resistor-16-lPin" pointList="-304,-216,-416,-216,-416,-236" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="Resistor-16-rPin" endpinid="Led-15-lPin" pointList="-384,-236,-372,-236" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Led-15-rPin" endpinid="Mega-1-GND2" pointList="-340,-236,-160,-236,-160,-232" />
+
+<item itemtype="Connector" uid="Connector-74" startpinid="KeyPad-32-Pin1" endpinid="Nano-29-5" pointList="-596,-96,-556,-96,-556,-128,-524,-128" />
+
+<item itemtype="Connector" uid="Connector-75" startpinid="KeyPad-32-Pin6" endpinid="Nano-29-10" pointList="-612,-48,-536,-48,-536,-88,-524,-88" />
+
+<item itemtype="Connector" uid="Connector-76" startpinid="KeyPad-32-Pin2" endpinid="Nano-29-6" pointList="-596,-80,-552,-80,-552,-120,-524,-120" />
+
+<item itemtype="Connector" uid="Connector-77" startpinid="KeyPad-32-Pin5" endpinid="Nano-29-9" pointList="-628,-48,-628,-40,-540,-40,-540,-96,-524,-96" />
+
+<item itemtype="Connector" uid="Connector-78" startpinid="KeyPad-32-Pin3" endpinid="Nano-29-7" pointList="-596,-64,-548,-64,-548,-112,-524,-112" />
+
+<item itemtype="Connector" uid="Connector-80" startpinid="KeyPad-32-Pin4" endpinid="Nano-29-8" pointList="-644,-48,-644,-36,-544,-36,-544,-104,-524,-104" />
+
+<item itemtype="Connector" uid="Connector-81" startpinid="SerialTerm-30-pin0" endpinid="Nano-29-0" pointList="-552,-176,-524,-176" />
+
+<item itemtype="Connector" uid="Connector-82" startpinid="SerialTerm-30-pin1" endpinid="Nano-29-1" pointList="-552,-160,-552,-184,-524,-184" />
+
+<item itemtype="Connector" uid="Connector-84" startpinid="KeyPad-32-Pin0" endpinid="Nano-29-4" pointList="-596,-112,-560,-112,-560,-136,-524,-136" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Nano-2-2" endpinid="Mega-1-18" pointList="-616,-328,-468,-328,-468,-360,-304,-360" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Mega-1-19" endpinid="Nano-2-3" pointList="-304,-368,-476,-368,-476,-320,-616,-320" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Ssd1306-4-PinSck" endpinid="Nano-2-A5" pointList="-612,-396,-612,-380,-556,-380,-556,-312,-568,-312" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Nano-2-A4" endpinid="Ssd1306-4-PinSda" pointList="-568,-304,-548,-304,-548,-396,-604,-396" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Nano-29-2" endpinid="Mega-1-16" pointList="-524,-152,-440,-152,-440,-344,-304,-344" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Mega-1-17" endpinid="Nano-29-3" pointList="-304,-352,-448,-352,-448,-144,-524,-144" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="Ssd1306-31-PinSck" endpinid="Nano-29-A5" pointList="-452,56,-480,56,-480,-48,-460,-48,-460,-136,-476,-136" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Nano-29-A4" endpinid="Ssd1306-31-PinSda" pointList="-476,-128,-456,-128,-456,-44,-484,-44,-484,64,-444,64,-444,56" />
+
+</circuit>
